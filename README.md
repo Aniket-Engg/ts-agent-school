@@ -31,7 +31,7 @@ Each lesson lives in its own folder with a runnable `index.ts` file and a step-b
 
 ### 1. Clone & install dependencies
 ```bash
-git clone https://github.com
+git clone https://github.com/Aniket-Engg/ts-agent-school.git
 cd ts-agent-school
 npm install
 ```
@@ -66,7 +66,7 @@ Click into any lesson folder to read the breakdown and run the code:
 
 ## 🛠️ Tech Stack
 * **Language:** TypeScript (executed directly via `tsx`)
-* **SDK:** Official `openai` Node SDK (pointed at `https://openrouter.ai`)
+* **SDK:** Official `openai` Node SDK (pointed at `https://openrouter.ai/api/v1`)
 * **Models:** `openrouter/free` (automatically routes to active free tool-capable models)
 
 ---
