@@ -4,7 +4,8 @@
   "description": "Learn how AI agents work under the hood in TypeScript—zero frameworks, zero magic.",
   "type": "module",
   "scripts": {
-    "lesson:00": "tsx lessons/00-hello-world/index.ts"
+    "lesson:00": "tsx lessons/00-hello-world/index.ts",
+    "lesson:01": "tsx lessons/01-live-weather-agent/index.ts"
   },
   "keywords": [
     "ai",
