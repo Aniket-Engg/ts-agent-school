@@ -1,0 +1,30 @@
+{
+  "name": "ts-agent-school",
+  "version": "1.0.0",
+  "description": "Learn how AI agents work under the hood in TypeScript—zero frameworks, zero magic.",
+  "type": "module",
+  "scripts": {
+    "lesson:00": "tsx lessons/00-hello-world/index.ts"
+  },
+  "keywords": [
+    "ai",
+    "agents",
+    "typescript",
+    "llm",
+    "openrouter",
+    "openai",
+    "tool-calling",
+    "function-calling"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "openai": "^4.77.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
