@@ -6,7 +6,8 @@
   "scripts": {
     "lesson:00": "tsx lessons/00-hello-world/index.ts",
     "lesson:01": "tsx lessons/01-live-weather-agent/index.ts",
-    "lesson:02": "tsx lessons/02-weather-comparator/index.ts"
+    "lesson:02": "tsx lessons/02-weather-comparator/index.ts",
+    "lesson:03": "tsx lessons/03-fault-tolerant-weather/index.ts"
   },
   "keywords": [
     "ai",
@@ -22,7 +23,7 @@
   "dependencies": {
     "dotenv": "^16.4.7",
     "openai": "^4.77.0",
-    "zod": "^3.24.1"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/node": "^22.10.2",
