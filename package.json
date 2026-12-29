@@ -8,7 +8,8 @@
     "lesson:01": "tsx lessons/01-live-weather-agent/index.ts",
     "lesson:02": "tsx lessons/02-weather-comparator/index.ts",
     "lesson:03": "tsx lessons/03-fault-tolerant-weather/index.ts",
-    "lesson:04": "tsx lessons/04-human-in-the-loop-notes/index.ts"
+    "lesson:04": "tsx lessons/04-human-in-the-loop-notes/index.ts",
+    "lesson:05": "tsx lessons/05-persistent-memory-chat/index.ts"
   },
   "keywords": [
     "ai",
